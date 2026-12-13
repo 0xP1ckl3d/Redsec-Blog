@@ -69,7 +69,7 @@ comments:
 pwa:
   enabled: true
   cache:
-    enabled: true
+    enabled: false
     deny_paths: []
 
 paginate: 10
@@ -144,3 +144,4 @@ jekyll-archives:
   permalinks:
     tag: /tags/:name/
     category: /categories/:name/
+
