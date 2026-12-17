@@ -35,13 +35,13 @@ That difference compounds fast on a real engagement. When a model batches 10–1
 
 {% assign shot = site.static_files | where: "path", "/assets/img/deepseek-vs-glm/deepseek-usage.png" | first %}
 {% if shot %}
-[/assets/img/deepseek-vs-glm/deepseek-usage.png]
+![DeepSeek 4.1 Flash token usage and cost breakdown](/assets/img/deepseek-vs-glm/deepseek-usage.png)
 _DeepSeek 4.1 Flash (1214): ~160M tokens across 897 requests for $2.40._
 {% endif %}
 
 {% assign shot = site.static_files | where: "path", "/assets/img/deepseek-vs-glm/glm-usage.png" | first %}
 {% if shot %}
-[/assets/img/deepseek-vs-glm/glm-usage.png]
+![GLM-5.3 token usage and cost breakdown](/assets/img/deepseek-vs-glm/glm-usage.png)
 _GLM-5.3: ~34.8M tokens across 366 requests for $13.98._
 {% endif %}
 
